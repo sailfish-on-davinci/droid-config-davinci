@@ -85,3 +85,42 @@ service qvrd qvrd_HYBRIS_DISABLED
 service vendor.dataqti /system/vendor/bin/qti_HYBRIS_DISABLED
     disabled
     override
+service vendor.imsqmidaemon imsqmidaemon_HYBRIS_DISABLED
+    disabled
+    override
+service vendor.cnd cnd_HYBRIS_DISABLED
+    disabled
+    override
+service dpmd dpmd_HYBRIS_DISABLED
+    disabled
+    override
+service dpmQmiMgr dpmQmiMgr_HYBRIS_DISABLED
+    disabled
+    override
+service healthd healthd_HYBRIS_DISABLED
+    disabled
+    override
+service health-hal-2-0 health-hal-2-0_HYBRIS_DISABLED
+    disabled
+    override
+service statsd statsd_HYBRIS_DISABLED
+    disabled
+    override
+service incidentd incidentd_HYBRIS_DISABLED
+    disabled
+    override
+service perfprofd perfprofd_HYBRIS_DISABLED
+    disabled
+    override
+service wifidisplayhalservice wifidisplayhalservice_HYBRIS_DISABLED
+    disabled
+    override
+service vendor.mlipay-1-1 mlipay_HYBRIS_DISABLED
+    disabled
+    override
+service soter-1-0 soter_HYBRIS_DISABLED
+    disabled
+    override
+service tui_comm-1-0 tui_comm_HYBRIS_DISABLED
+    disabled
+    override
