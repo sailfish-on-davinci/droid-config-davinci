@@ -100,9 +100,6 @@ service dpmQmiMgr dpmQmiMgr_HYBRIS_DISABLED
 service healthd healthd_HYBRIS_DISABLED
     disabled
     override
-service health-hal-2-0 health-hal-2-0_HYBRIS_DISABLED
-    disabled
-    override
 service statsd statsd_HYBRIS_DISABLED
     disabled
     override
